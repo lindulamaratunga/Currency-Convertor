@@ -1,0 +1,35 @@
+# Version control
+.git
+.gitignore
+.gitattributes
+.github
+
+# IDE and editor
+.vs
+.vscode
+.idea
+*.user
+*.suo
+*.rsuser
+
+# Build outputs
+**/bin
+**/obj
+**/out
+**/logs
+**/*.user
+**/*.db
+**/*.mdf
+**/*.ldf
+
+# Tests are not published with the API
+Money.Tests
+
+# Docs and Docker metadata (the daemon reads the Dockerfile itself)
+**/*.md
+Dockerfile*
+.dockerignore
+
+# OS junk
+Thumbs.db
+.DS_Store
