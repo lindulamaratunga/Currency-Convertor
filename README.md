@@ -198,7 +198,6 @@ Logs are written to the `logs/` directory with daily rotation. Configure Serilog
 
 ## 🚀 Deployment
 Created Dockerfile for containerization. Use the following commands to build and run the Docker image:
-
 ### Local Development
 ```bash
 dotnet run
